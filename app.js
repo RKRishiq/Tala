@@ -236,10 +236,16 @@
   }
 
   function showScreen(name) {
-    els.welcome.classList.toggle("hidden", name !== "welcome");
-    els.start.classList.toggle("hidden", name !== "start");
-    els.exam.classList.toggle("hidden", name !== "exam");
-    els.result.classList.toggle("hidden", name !== "result");
+    var map = {
+      welcome: els.welcome,
+      start: els.start,
+      exam: els.exam,
+      result: els.result,
+    };
+    Object.keys(map).forEach(function (key) {
+      if (!map[key]) return;
+      map[key].classList.toggle("hidden", key !== name);
+    });
   }
 
   function formatTime(ms) {
@@ -458,16 +464,16 @@
       renderQuestion();
       return;
     }
-    if (saved && saved.status === "completed") {
-      state = saved;
-      showResults();
-      return;
-    }
     if (saved && saved.status === "in_progress" && saved.endsAt <= Date.now()) {
       state = saved;
       finishTest(true);
       return;
     }
+    // Fresh visit or old completed attempt: always open on welcome only
+    if (saved && saved.status === "completed") {
+      clearState();
+    }
+    state = null;
     showScreen("welcome");
   }
 
