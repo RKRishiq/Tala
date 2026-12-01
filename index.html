@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VITREE Management Mock Test</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- START SCREEN -->
+    <section id="screen-start" class="screen">
+      <header class="hero">
+        <p class="eyebrow">Practice · Paper code MGT</p>
+        <h1>VITREE Management Mock Test</h1>
+        <p class="lede">
+          Unofficial practice paper for Ph.D. Business Administration in Management.
+          Built to VIT’s published 100-mark blueprint. Not an official VIT question paper.
+        </p>
+      </header>
+
+      <div class="info-grid">
+        <div class="info-item">
+          <span class="info-label">Duration</span>
+          <span class="info-value">2 hours</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">Questions</span>
+          <span class="info-value">100 MCQs</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">Marking</span>
+          <span class="info-value">+1 / 0 wrong</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">Each attempt</span>
+          <span class="info-value">New paper</span>
+        </div>
+      </div>
+
+      <ul class="section-list">
+        <li><strong>70</strong> Management (7 from each of 10 MGT units)</li>
+        <li><strong>15</strong> English Communication</li>
+        <li><strong>15</strong> Statistics &amp; Probability</li>
+      </ul>
+
+      <button type="button" id="btn-start" class="btn btn-primary">Start test</button>
+      <p class="footnote">Questions are original practice items aligned to the official syllabus. A fresh set is drawn every time you start.</p>
+    </section>
+
+    <!-- EXAM SCREEN -->
+    <section id="screen-exam" class="screen hidden">
+      <header class="exam-bar">
+        <div class="exam-meta">
+          <span id="paper-code" class="paper-code"></span>
+          <span id="q-progress" class="q-progress"></span>
+        </div>
+        <div id="timer" class="timer" aria-live="polite">02:00:00</div>
+      </header>
+
+      <div class="exam-layout">
+        <main class="question-panel">
+          <p id="section-label" class="section-label"></p>
+          <h2 id="question-text" class="question-text"></h2>
+          <div id="options" class="options" role="radiogroup"></div>
+          <div class="nav-row">
+            <button type="button" id="btn-prev" class="btn btn-secondary">Previous</button>
+            <button type="button" id="btn-review" class="btn btn-ghost">Mark for review</button>
+            <button type="button" id="btn-next" class="btn btn-secondary">Next</button>
+          </div>
+          <div class="submit-row">
+            <button type="button" id="btn-submit" class="btn btn-primary">Submit test</button>
+          </div>
+        </main>
+
+        <aside class="palette-panel" aria-label="Question palette">
+          <p class="palette-title">Questions</p>
+          <div id="palette" class="palette"></div>
+          <ul class="legend">
+            <li><span class="dot answered"></span> Answered</li>
+            <li><span class="dot review"></span> Review</li>
+            <li><span class="dot unanswered"></span> Not answered</li>
+            <li><span class="dot current"></span> Current</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- RESULT SCREEN -->
+    <section id="screen-result" class="screen hidden">
+      <header class="hero compact">
+        <p class="eyebrow">Attempt complete</p>
+        <h1>Your results</h1>
+        <p id="result-paper-code" class="lede"></p>
+      </header>
+
+      <div class="score-grid">
+        <div class="score-card total">
+          <span class="info-label">Total</span>
+          <span id="score-total" class="score-big"></span>
+        </div>
+        <div class="score-card">
+          <span class="info-label">Management</span>
+          <span id="score-mgt" class="score-num"></span>
+        </div>
+        <div class="score-card">
+          <span class="info-label">English</span>
+          <span id="score-eng" class="score-num"></span>
+        </div>
+        <div class="score-card">
+          <span class="info-label">Statistics</span>
+          <span id="score-stat" class="score-num"></span>
+        </div>
+      </div>
+
+      <div class="result-actions">
+        <button type="button" id="btn-mistakes" class="btn btn-secondary">Show mistakes only</button>
+        <button type="button" id="btn-all-key" class="btn btn-ghost">Show full answer key</button>
+        <button type="button" id="btn-restart" class="btn btn-primary">Start new paper</button>
+      </div>
+
+      <div id="answer-key" class="answer-key"></div>
+    </section>
+  </div>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <h3 id="modal-title">Submit test?</h3>
+      <p id="modal-body">Unanswered questions will score 0. You cannot change answers after submit.</p>
+      <div class="modal-actions">
+        <button type="button" id="modal-cancel" class="btn btn-secondary">Continue test</button>
+        <button type="button" id="modal-confirm" class="btn btn-primary">Submit now</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
