@@ -39,12 +39,12 @@ Syllabus sources:
 
 ## Live site
 
-- App: https://kadhar-claritiq.github.io/vitree-mgt-mock/
-- Repo: https://github.com/kadhar-claritiq/vitree-mgt-mock
+- App: https://RKRishiq.github.io/Tala/
+- Repo: https://github.com/RKRishiq/Tala
 
 ## Deploy free on GitHub Pages
 
-Already enabled for this repo from the `main` branch root. To host a fork:
+Already set up for this repo from the `main` branch root. To host a fork:
 
 1. Create a public GitHub repository
 2. Push these files to the `main` branch
