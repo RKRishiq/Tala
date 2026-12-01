@@ -58,6 +58,36 @@ body {
   to { opacity: 1; transform: none; }
 }
 
+.welcome-card {
+  min-height: min(70vh, 560px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 36rem;
+  padding: 2rem 0 1rem;
+  animation: fadeIn 0.35s ease;
+}
+
+.welcome-emoji {
+  margin: 0 0 1rem;
+  font-size: 2.75rem;
+  line-height: 1;
+  letter-spacing: 0.15em;
+}
+
+.welcome-title {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 750;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.welcome-lede {
+  margin-bottom: 1.75rem;
+}
+
 .hero {
   margin-bottom: 1.75rem;
 }

@@ -38,9 +38,11 @@
   var showMistakesOnly = false;
 
   var els = {
+    welcome: document.getElementById("screen-welcome"),
     start: document.getElementById("screen-start"),
     exam: document.getElementById("screen-exam"),
     result: document.getElementById("screen-result"),
+    btnWelcome: document.getElementById("btn-welcome"),
     btnStart: document.getElementById("btn-start"),
     paperCode: document.getElementById("paper-code"),
     qProgress: document.getElementById("q-progress"),
@@ -234,6 +236,7 @@
   }
 
   function showScreen(name) {
+    els.welcome.classList.toggle("hidden", name !== "welcome");
     els.start.classList.toggle("hidden", name !== "start");
     els.exam.classList.toggle("hidden", name !== "exam");
     els.result.classList.toggle("hidden", name !== "result");
@@ -465,10 +468,14 @@
       finishTest(true);
       return;
     }
-    showScreen("start");
+    showScreen("welcome");
   }
 
   // Events
+  els.btnWelcome.addEventListener("click", function () {
+    showScreen("start");
+  });
+
   els.btnStart.addEventListener("click", function () {
     clearState();
     startNewTest();
