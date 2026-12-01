@@ -3079,6 +3079,706 @@ window.VITREE_BANK = [
     ],
     "correct": 0,
     "reason": "Width is the size of each class."
+  },
+  {
+    "id": "eco-17",
+    "section": "management",
+    "unit": "economics",
+    "stem": "For a Giffen good, when the price rises, the income effect:",
+    "options": [
+      "Reinforces the substitution effect so demand falls sharply",
+      "Is negative and outweighs the substitution effect, causing quantity demanded to rise",
+      "Is exactly zero",
+      "Shifts the supply curve to the right"
+    ],
+    "correct": 1,
+    "reason": "Giffen goods are strongly inferior goods where the negative income effect dominates the substitution effect, yielding an upward-sloping demand curve."
+  },
+  {
+    "id": "eco-18",
+    "section": "management",
+    "unit": "economics",
+    "stem": "In a Nash Equilibrium of a non-cooperative game:",
+    "options": [
+      "All players always achieve the maximum combined payoff",
+      "No player can improve their payoff by unilaterally changing their own strategy",
+      "Players sign a legally binding cartel agreement",
+      "The first mover always loses"
+    ],
+    "correct": 1,
+    "reason": "At a Nash equilibrium, each player's strategy is the best response to the strategies chosen by all other players."
+  },
+  {
+    "id": "eco-19",
+    "section": "management",
+    "unit": "economics",
+    "stem": "Stagflation is characterized by the simultaneous occurrence of:",
+    "options": [
+      "High economic growth and falling prices",
+      "High inflation, stagnant output, and rising unemployment",
+      "Low inflation and full employment",
+      "Budget surplus and trade surplus"
+    ],
+    "correct": 1,
+    "reason": "Stagflation combines economic stagnation (low growth/high unemployment) with persistent price inflation."
+  },
+  {
+    "id": "eco-20",
+    "section": "management",
+    "unit": "economics",
+    "stem": "When the RBI raises the Repo Rate, the immediate intended effect is to:",
+    "options": [
+      "Make borrowing costlier for commercial banks and curb liquidity/inflation",
+      "Increase money supply in the economy",
+      "Lower home loan EMIs immediately",
+      "Eliminate the Statutory Liquidity Ratio"
+    ],
+    "correct": 0,
+    "reason": "A higher repo rate raises the cost of central bank funds for commercial banks, tightening credit and cooling inflation."
+  },
+  {
+    "id": "eco-21",
+    "section": "management",
+    "unit": "economics",
+    "stem": "Cross-price elasticity of demand between two complementary goods (such as printers and ink cartridges) is:",
+    "options": [
+      "Positive",
+      "Negative",
+      "Always equal to +1",
+      "Infinite"
+    ],
+    "correct": 1,
+    "reason": "When the price of one complement rises, demand for the paired good falls, producing negative cross-price elasticity."
+  },
+  {
+    "id": "ohr-17",
+    "section": "management",
+    "unit": "obhr",
+    "stem": "In Tuckman’s model of group development, the stage marked by intragroup conflict over roles and leadership is:",
+    "options": [
+      "Forming",
+      "Storming",
+      "Norming",
+      "Adjourning"
+    ],
+    "correct": 1,
+    "reason": "Tuckman’s sequence is Forming → Storming (conflict/resistance) → Norming → Performing → Adjourning."
+  },
+  {
+    "id": "ohr-18",
+    "section": "management",
+    "unit": "obhr",
+    "stem": "According to McClelland’s Theory of Needs, individuals with a high Need for Achievement (nAch) prefer tasks with:",
+    "options": [
+      "Zero risk and guaranteed routine outcomes",
+      "Moderate, calculated risk and clear personal responsibility for feedback",
+      "Extreme lottery-like odds",
+      "Strict supervisory micromanagement"
+    ],
+    "correct": 1,
+    "reason": "High achievers avoid both overly easy and purely luck-based tasks, preferring moderate risk where effort drives results."
+  },
+  {
+    "id": "ohr-19",
+    "section": "management",
+    "unit": "obhr",
+    "stem": "In performance appraisal, the 'Halo Effect' occurs when a rater:",
+    "options": [
+      "Rates all employees strictly at the midpoint",
+      "Allows one prominent positive trait to bias ratings across all other dimensions",
+      "Evaluates only the last two weeks of the year",
+      "Compares employees against each other in a forced ranking"
+    ],
+    "correct": 1,
+    "reason": "The halo error generalizes a single favorable impression across unrelated performance criteria."
+  },
+  {
+    "id": "ohr-20",
+    "section": "management",
+    "unit": "obhr",
+    "stem": "In Hersey and Blanchard’s Situational Leadership model, a leader adjusts their style primarily based on followers’:",
+    "options": [
+      "Seniority in years only",
+      "Readiness / maturity (ability and willingness to perform a task)",
+      "Educational degrees alone",
+      "Compensation bracket"
+    ],
+    "correct": 1,
+    "reason": "Situational leadership matches Telling, Selling, Participating, or Delegating to follower task readiness."
+  },
+  {
+    "id": "ohr-21",
+    "section": "management",
+    "unit": "obhr",
+    "stem": "Collective bargaining in industrial relations refers to negotiation between:",
+    "options": [
+      "Two competing suppliers over raw material prices",
+      "Employers (or management) and employee representatives/unions over terms of employment",
+      "Customers and retail stores",
+      "Shareholders and external auditors"
+    ],
+    "correct": 1,
+    "reason": "Collective bargaining determines wages, hours, and working conditions between management and labor unions."
+  },
+  {
+    "id": "it-17",
+    "section": "management",
+    "unit": "it",
+    "stem": "In relational databases, 'Normalization' is primarily performed to:",
+    "options": [
+      "Increase data redundancy across tables",
+      "Minimize data redundancy and eliminate update/insertion/deletion anomalies",
+      "Encrypt passwords using SHA-256",
+      "Convert SQL databases into spreadsheets"
+    ],
+    "correct": 1,
+    "reason": "Normal forms (1NF, 2NF, 3NF) structure tables to reduce duplication and preserve data integrity."
+  },
+  {
+    "id": "it-18",
+    "section": "management",
+    "unit": "it",
+    "stem": "In technology adoption research, the Technology Acceptance Model (TAM) proposes that behavioral intention is driven mainly by:",
+    "options": [
+      "Perceived Usefulness and Perceived Ease of Use",
+      "Hardware clock speed and RAM size",
+      "Advertising spend and brand logo",
+      "Government tax subsidies"
+    ],
+    "correct": 0,
+    "reason": "Davis’s TAM centers on Perceived Usefulness (PU) and Perceived Ease of Use (PEOU)."
+  },
+  {
+    "id": "it-19",
+    "section": "management",
+    "unit": "it",
+    "stem": "Blockchain technology ensures tamper-resistance across distributed ledgers mainly through:",
+    "options": [
+      "A single central administrator password",
+      "Cryptographic hashing linking each block to its predecessor and consensus mechanisms",
+      "Storing all records in plain text on one server",
+      "Manual daily audits"
+    ],
+    "correct": 1,
+    "reason": "Each block stores the cryptographic hash of the previous block, making retroactive edits detectable across nodes."
+  },
+  {
+    "id": "it-20",
+    "section": "management",
+    "unit": "it",
+    "stem": "In IT governance and cybersecurity, 'Two-Factor Authentication (2FA)' combines:",
+    "options": [
+      "Two different passwords written on paper",
+      "Two distinct authentication categories (e.g., something you know plus something you have/are)",
+      "Two usernames for the same account",
+      "Two firewalls from the same vendor"
+    ],
+    "correct": 1,
+    "reason": "2FA requires two independent factor types (knowledge, possession, or inherence)."
+  },
+  {
+    "id": "fin-17",
+    "section": "management",
+    "unit": "finance",
+    "stem": "In the Capital Asset Pricing Model (CAPM), a stock’s Beta (β) measures its:",
+    "options": [
+      "Diversifiable company-specific risk",
+      "Systematic (market) risk sensitivity relative to the overall market portfolio",
+      "Dividend payout ratio",
+      "Book-to-market ratio"
+    ],
+    "correct": 1,
+    "reason": "CAPM prices only non-diversifiable systematic risk captured by Beta."
+  },
+  {
+    "id": "fin-18",
+    "section": "management",
+    "unit": "finance",
+    "stem": "In DuPont Analysis, Return on Equity (ROE) is decomposed into which three components?",
+    "options": [
+      "Net Profit Margin × Asset Turnover × Equity Multiplier (Financial Leverage)",
+      "Gross Margin × Current Ratio × Debt Ratio",
+      "Operating Margin × Quick Ratio × Dividend Yield",
+      "ROA × Beta × Risk-Free Rate"
+    ],
+    "correct": 0,
+    "reason": "Three-step DuPont breaks ROE into profitability, asset efficiency, and financial leverage."
+  },
+  {
+    "id": "fin-19",
+    "section": "management",
+    "unit": "finance",
+    "stem": "According to the Pecking Order Theory of capital structure, firms prefer to finance new investments in which sequence?",
+    "options": [
+      "New Equity → Debt → Retained Earnings",
+      "Internal funds (Retained Earnings) → Debt → New Equity",
+      "Convertible Bonds → New Equity → Retained Earnings",
+      "Preference Shares → New Equity → Bank Overdraft"
+    ],
+    "correct": 1,
+    "reason": "Due to asymmetric information costs, firms prefer internal cash flows first, debt second, and external equity last."
+  },
+  {
+    "id": "fin-20",
+    "section": "management",
+    "unit": "finance",
+    "stem": "In Activity-Based Costing (ABC), overhead costs are allocated to products based on:",
+    "options": [
+      "Direct labor hours exclusively",
+      "Specific cost drivers that cause the underlying activities to occur",
+      "Equal split across all product lines",
+      "Selling price per unit"
+    ],
+    "correct": 1,
+    "reason": "ABC links overhead pools to activities and assigns costs via causal cost drivers."
+  },
+  {
+    "id": "fin-21",
+    "section": "management",
+    "unit": "finance",
+    "stem": "When mutually exclusive projects have conflicting rankings between NPV and IRR due to scale or timing differences, financial theory recommends choosing the project with the higher:",
+    "options": [
+      "IRR",
+      "NPV",
+      "Payback period",
+      "Accounting Rate of Return"
+    ],
+    "correct": 1,
+    "reason": "NPV measures absolute shareholder wealth creation and assumes realistic reinvestment at the cost of capital."
+  },
+  {
+    "id": "ops-17",
+    "section": "management",
+    "unit": "operations",
+    "stem": "In queuing theory (M/M/1 model), if the customer arrival rate (λ) approaches or exceeds the service rate (μ), the average queue length:",
+    "options": [
+      "Drops to zero",
+      "Grows without bound (becomes unstable/infinite)",
+      "Equals λ − μ",
+      "Remains constant at 1"
+    ],
+    "correct": 1,
+    "reason": "Steady-state stability in a single-server queue requires utilization ρ = λ/μ < 1."
+  },
+  {
+    "id": "ops-18",
+    "section": "management",
+    "unit": "operations",
+    "stem": "The 'Bullwhip Effect' in supply chain management refers to:",
+    "options": [
+      "Decreasing inventory levels as you move upstream toward raw material suppliers",
+      "Amplification of order variability as demand information moves upstream from retailers to manufacturers",
+      "Faster shipping speeds during peak seasons",
+      "Elimination of safety stock through VMI"
+    ],
+    "correct": 1,
+    "reason": "Small fluctuations in retail consumer demand cause progressively larger order swings upstream."
+  },
+  {
+    "id": "ops-19",
+    "section": "management",
+    "unit": "operations",
+    "stem": "In PERT analysis, if Optimistic time = a, Most Likely time = m, and Pessimistic time = b, the expected activity time (t_e) is:",
+    "options": [
+      "(a + m + b) / 3",
+      "(a + 4m + b) / 6",
+      "(a + 2m + b) / 4",
+      "(b − a) / 6"
+    ],
+    "correct": 1,
+    "reason": "PERT uses the Beta-distribution weighted average: (a + 4m + b)/6."
+  },
+  {
+    "id": "ops-20",
+    "section": "management",
+    "unit": "operations",
+    "stem": "A 'Poka-Yoke' mechanism in lean manufacturing is designed to:",
+    "options": [
+      "Forecast long-term macroeconomic GDP",
+      "Mistake-proof processes so human errors cannot become defects",
+      "Calculate EOQ under quantity discounts",
+      "Schedule employee vacation rosters"
+    ],
+    "correct": 1,
+    "reason": "Poka-Yoke (mistake-proofing) prevents or immediately detects inadvertent operator errors."
+  },
+  {
+    "id": "ops-21",
+    "section": "management",
+    "unit": "operations",
+    "stem": "In Linear Programming, 'Shadow Price' of a binding resource constraint represents:",
+    "options": [
+      "The historical purchase cost of the machine",
+      "The marginal improvement in the objective function per unit increase in the right-hand side of that constraint",
+      "Zero by definition",
+      "The total sunk cost of production"
+    ],
+    "correct": 1,
+    "reason": "Shadow price (dual value) shows how much optimal profit/cost changes per unit of additional scarce resource."
+  },
+  {
+    "id": "res-17",
+    "section": "management",
+    "unit": "research",
+    "stem": "In Factor Analysis, the Kaiser-Meyer-Olkin (KMO) statistic is used to assess:",
+    "options": [
+      "Causality between independent and dependent variables",
+      "Sampling adequacy and suitability of data for factor analysis",
+      "Multicollinearity in binary logistic regression only",
+      "Non-response bias in longitudinal panels"
+    ],
+    "correct": 1,
+    "reason": "KMO values closer to 1 (typically > 0.60) indicate that factor analysis is appropriate for the correlation matrix."
+  },
+  {
+    "id": "res-18",
+    "section": "management",
+    "unit": "research",
+    "stem": "When evaluating a reflective measurement model in Structural Equation Modeling (SEM), Average Variance Extracted (AVE) above 0.50 demonstrates:",
+    "options": [
+      "Convergent validity",
+      "Absence of common method bias",
+      "Discriminant validity alone",
+      "Normality of residuals"
+    ],
+    "correct": 0,
+    "reason": "AVE ≥ 0.50 indicates the latent construct explains more than half of the variance of its indicators (convergent validity)."
+  },
+  {
+    "id": "res-19",
+    "section": "management",
+    "unit": "research",
+    "stem": "A variable that explains the underlying mechanism *through which* an independent variable influences a dependent variable is called a:",
+    "options": [
+      "Moderator variable",
+      "Mediator variable",
+      "Control variable",
+      "Confounding variable"
+    ],
+    "correct": 1,
+    "reason": "A mediator transmits the causal effect (X → M → Y), whereas a moderator alters the strength/direction of X → Y."
+  },
+  {
+    "id": "res-20",
+    "section": "management",
+    "unit": "research",
+    "stem": "In multiple regression, a Variance Inflation Factor (VIF) greater than 10 signals a serious issue with:",
+    "options": [
+      "Heteroscedasticity",
+      "Multicollinearity among predictor variables",
+      "Autocorrelation in cross-sectional data",
+      "Low Cronbach’s alpha"
+    ],
+    "correct": 1,
+    "reason": "High VIF indicates strong linear correlation among independent predictors, inflating standard errors."
+  },
+  {
+    "id": "res-21",
+    "section": "management",
+    "unit": "research",
+    "stem": "The 'Hawthorne Effect' in behavioral research occurs when participants:",
+    "options": [
+      "Drop out of a multi-year study",
+      "Modify their behavior simply because they know they are being observed",
+      "Refuse to sign informed consent forms",
+      "Give socially desirable answers only on online forms"
+    ],
+    "correct": 1,
+    "reason": "Awareness of observation itself alters participant performance or behavior."
+  },
+  {
+    "id": "mkt-17",
+    "section": "management",
+    "unit": "marketing",
+    "stem": "In the SERVQUAL model developed by Parasuraman, Zeithaml, and Berry, the five service quality dimensions are:",
+    "options": [
+      "Product, Price, Place, Promotion, People",
+      "Tangibles, Reliability, Responsiveness, Assurance, Empathy",
+      "Awareness, Interest, Desire, Action, Retention",
+      "Reach, Frequency, Impact, Cost, Conversion"
+    ],
+    "correct": 1,
+    "reason": "SERVQUAL measures perceived minus expected service across RATER (Reliability, Assurance, Tangibles, Empathy, Responsiveness)."
+  },
+  {
+    "id": "mkt-18",
+    "section": "management",
+    "unit": "marketing",
+    "stem": "In Rogers’ Diffusion of Innovations curve, which adopter category immediately follows 'Early Adopters'?",
+    "options": [
+      "Innovators",
+      "Early Majority",
+      "Late Majority",
+      "Laggards"
+    ],
+    "correct": 1,
+    "reason": "Adopter sequence: Innovators (2.5%) → Early Adopters (13.5%) → Early Majority (34%) → Late Majority (34%) → Laggards (16%)."
+  },
+  {
+    "id": "mkt-19",
+    "section": "management",
+    "unit": "marketing",
+    "stem": "Cognitive dissonance in consumer behavior is most likely to occur:",
+    "options": [
+      "Before need recognition for low-involvement FMCG items",
+      "After a high-involvement purchase when the buyer doubts whether they made the right choice",
+      "During routine habitual rebuying",
+      "When a product is completely free"
+    ],
+    "correct": 1,
+    "reason": "Post-purchase dissonance arises when buyers weigh attractive forgone alternatives after costly or important decisions."
+  },
+  {
+    "id": "mkt-20",
+    "section": "management",
+    "unit": "marketing",
+    "stem": "Selling a completely new product line to an entirely new market segment in the Ansoff Matrix is classified as:",
+    "options": [
+      "Market Penetration",
+      "Market Development",
+      "Product Development",
+      "Diversification"
+    ],
+    "correct": 3,
+    "reason": "New Product + New Market = Diversification (the highest-risk growth quadrant)."
+  },
+  {
+    "id": "str-17",
+    "section": "management",
+    "unit": "strategy",
+    "stem": "In Barney’s Resource-Based View (RBV), a firm achieves sustained competitive advantage when its resources are:",
+    "options": [
+      "Valuable, Rare, Inimitable, and Organized (VRIO)",
+      "Cheap, Abundant, Easily Copied, and Outsourced",
+      "Tangible, Liquid, Short-term, and Public",
+      "Regulated, Standardized, and Homogeneous"
+    ],
+    "correct": 0,
+    "reason": "VRIO attributes prevent competitors from easily duplicating or substituting a firm's strategic capabilities."
+  },
+  {
+    "id": "str-18",
+    "section": "management",
+    "unit": "strategy",
+    "stem": "In Porter’s Value Chain framework, which of the following is classified as a 'Support Activity' rather than a 'Primary Activity'?",
+    "options": [
+      "Inbound Logistics",
+      "Outbound Logistics",
+      "Procurement and Technology Development",
+      "Marketing and Sales"
+    ],
+    "correct": 2,
+    "reason": "Primary activities are Inbound Logistics, Operations, Outbound Logistics, Marketing/Sales, and Service; Procurement, Tech Dev, HRM, and Firm Infrastructure are support activities."
+  },
+  {
+    "id": "ib-17",
+    "section": "management",
+    "unit": "international",
+    "stem": "Dunning’s Eclectic Paradigm (OLI Framework) explains foreign direct investment through which three advantages?",
+    "options": [
+      "Ownership, Location, and Internalization",
+      "Operations, Logistics, and Innovation",
+      "Outsourcing, Licensing, and Integration",
+      "Output, Labor, and Inflation"
+    ],
+    "correct": 0,
+    "reason": "FDI occurs when Ownership (O), Location (L), and Internalization (I) advantages are simultaneously present."
+  },
+  {
+    "id": "ent-17",
+    "section": "management",
+    "unit": "entrepreneurship",
+    "stem": "Saras Sarasvathy’s 'Effectuation' theory suggests expert entrepreneurs start by:",
+    "options": [
+      "Writing a 100-page deterministic forecast before acting",
+      "Assessing their existing means (who they are, what they know, whom they know) and controlling affordable loss",
+      "Raising maximum venture debt before validating customer needs",
+      "Copying established incumbents verbatim"
+    ],
+    "correct": 1,
+    "reason": "Effectuation is means-driven and focuses on affordable loss rather than predictive causal planning."
+  },
+  {
+    "id": "ent-18",
+    "section": "management",
+    "unit": "entrepreneurship",
+    "stem": "In the Business Model Canvas (Osterwalder), the building block that describes how a company communicates with and reaches its customer segments to deliver a Value Proposition is:",
+    "options": [
+      "Key Resources",
+      "Channels",
+      "Cost Structure",
+      "Key Partnerships"
+    ],
+    "correct": 1,
+    "reason": "Channels represent the communication, distribution, and sales touchpoints with customers."
+  },
+  {
+    "id": "eng-33",
+    "section": "english",
+    "unit": "english",
+    "stem": "Conditional clause: “If the researcher ___ the sample size earlier, the statistical power would have been higher.”",
+    "options": [
+      "increased",
+      "had increased",
+      "would increase",
+      "increases"
+    ],
+    "correct": 1,
+    "reason": "Third conditional (past unreal) requires past perfect ('had increased') in the 'if' clause."
+  },
+  {
+    "id": "eng-34",
+    "section": "english",
+    "unit": "english",
+    "stem": "Subject–verb agreement: “A number of research papers ___ been submitted to the journal this month.”",
+    "options": [
+      "has",
+      "have",
+      "was",
+      "is"
+    ],
+    "correct": 1,
+    "reason": "'A number of + plural noun' takes a plural verb ('have'), whereas 'The number of' takes a singular verb."
+  },
+  {
+    "id": "eng-35",
+    "section": "english",
+    "unit": "english",
+    "stem": "Choose the correct preposition: “The empirical findings are consistent ___ prior theoretical models.”",
+    "options": [
+      "to",
+      "with",
+      "at",
+      "upon"
+    ],
+    "correct": 1,
+    "reason": "'Consistent with' is the standard academic collocation."
+  },
+  {
+    "id": "eng-36",
+    "section": "english",
+    "unit": "english",
+    "stem": "In academic and business writing, 'Affect' versus 'Effect' is correctly used in which sentence?",
+    "options": [
+      "Interest rate hikes directly effect corporate borrowing costs.",
+      "Interest rate hikes directly affect corporate borrowing costs.",
+      "The new policy had a positive affect on employee retention.",
+      "Inflation effects consumer purchasing power immediately."
+    ],
+    "correct": 1,
+    "reason": "'Affect' is primarily a verb (to influence); 'effect' is primarily a noun (the result)."
+  },
+  {
+    "id": "eng-37",
+    "section": "english",
+    "unit": "english",
+    "stem": "When converting a line chart showing quarterly revenue trends into a concise executive paragraph (transcoding), the writer should prioritize:",
+    "options": [
+      "Listing every single decimal point without interpretation",
+      "Highlighting overall direction, inflection points, and key comparative shifts",
+      "Using purely decorative metaphors without numbers",
+      "Ignoring the axis labels"
+    ],
+    "correct": 1,
+    "reason": "Effective transcoding synthesizes patterns, peaks, troughs, and key figures accurately."
+  },
+  {
+    "id": "eng-38",
+    "section": "english",
+    "unit": "english",
+    "stem": "Choose the sentence with correct punctuation for a non-restrictive relative clause:",
+    "options": [
+      "The questionnaire which was pilot-tested in Chennai yielded high reliability.",
+      "The questionnaire, which was pilot-tested in Chennai, yielded high reliability.",
+      "The questionnaire which was pilot-tested in Chennai, yielded high reliability.",
+      "The questionnaire, which was pilot-tested in Chennai yielded high reliability."
+    ],
+    "correct": 1,
+    "reason": "Non-restrictive 'which' clauses require paired commas before and after the clause."
+  },
+  {
+    "id": "sta-29",
+    "section": "statistics",
+    "unit": "statistics",
+    "stem": "In a Chi-square test of independence for a contingency table with 4 rows and 3 columns, the degrees of freedom (df) equal:",
+    "options": [
+      "12",
+      "6",
+      "7",
+      "11"
+    ],
+    "correct": 1,
+    "reason": "df = (r − 1)(c − 1) = (4 − 1)(3 − 1) = 3 × 2 = 6."
+  },
+  {
+    "id": "sta-30",
+    "section": "statistics",
+    "unit": "statistics",
+    "stem": "For a standard normal distribution, approximately what percentage of observations fall within ±2 standard deviations of the mean?",
+    "options": [
+      "68.27%",
+      "95.45%",
+      "99.73%",
+      "50.00%"
+    ],
+    "correct": 1,
+    "reason": "Empirical rule: ~68% within ±1 SD, ~95.45% within ±2 SD, and ~99.73% within ±3 SD."
+  },
+  {
+    "id": "sta-31",
+    "section": "statistics",
+    "unit": "statistics",
+    "stem": "In a normal distribution, the value of Karl Pearson’s coefficient of skewness is:",
+    "options": [
+      "+1",
+      "−1",
+      "0",
+      "3"
+    ],
+    "correct": 2,
+    "reason": "A normal distribution is perfectly symmetric around its mean, so skewness = 0."
+  },
+  {
+    "id": "sta-32",
+    "section": "statistics",
+    "unit": "statistics",
+    "stem": "Which non-parametric test is the direct alternative to the independent-samples t-test when normality is violated?",
+    "options": [
+      "Mann-Whitney U test",
+      "Kruskal-Wallis test",
+      "Wilcoxon signed-rank test",
+      "Durbin-Watson test"
+    ],
+    "correct": 0,
+    "reason": "Mann-Whitney U compares two independent groups without assuming normality (Kruskal-Wallis is for 3+ groups)."
+  },
+  {
+    "id": "sta-33",
+    "section": "statistics",
+    "unit": "statistics",
+    "stem": "The Durbin-Watson statistic is used in regression analysis to detect the presence of:",
+    "options": [
+      "Multicollinearity",
+      "First-order autocorrelation in the residuals",
+      "Outliers in the dependent variable",
+      "Non-linearity in predictors"
+    ],
+    "correct": 1,
+    "reason": "Durbin-Watson tests for serial correlation (autocorrelation) in time-series regression errors."
+  },
+  {
+    "id": "sta-34",
+    "section": "statistics",
+    "unit": "statistics",
+    "stem": "A Z-test is generally preferred over a Student’s t-test for testing a population mean when:",
+    "options": [
+      "Sample size is n = 8 and population variance is unknown",
+      "Population standard deviation (σ) is known (or sample size is sufficiently large, n ≥ 30)",
+      "Data are strictly categorical",
+      "Comparing variances of two populations"
+    ],
+    "correct": 1,
+    "reason": "When σ is known (or n is large by CLT), the test statistic follows the standard normal Z distribution."
   }
 ];
 
