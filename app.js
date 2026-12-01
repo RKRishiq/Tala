@@ -39,10 +39,8 @@
 
   var els = {
     welcome: document.getElementById("screen-welcome"),
-    start: document.getElementById("screen-start"),
     exam: document.getElementById("screen-exam"),
     result: document.getElementById("screen-result"),
-    btnWelcome: document.getElementById("btn-welcome"),
     btnStart: document.getElementById("btn-start"),
     paperCode: document.getElementById("paper-code"),
     qProgress: document.getElementById("q-progress"),
@@ -238,7 +236,6 @@
   function showScreen(name) {
     var map = {
       welcome: els.welcome,
-      start: els.start,
       exam: els.exam,
       result: els.result,
     };
@@ -477,11 +474,7 @@
     showScreen("welcome");
   }
 
-  // Events
-  els.btnWelcome.addEventListener("click", function () {
-    showScreen("start");
-  });
-
+  // Events — flow: welcome → test → result
   els.btnStart.addEventListener("click", function () {
     clearState();
     startNewTest();
@@ -541,14 +534,10 @@
   });
 
   els.btnRestart.addEventListener("click", function () {
-    if (
-      confirm(
-        "Start a new paper? This clears the current result and draws a different set of questions."
-      )
-    ) {
-      clearState();
-      startNewTest();
-    }
+    clearState();
+    state = null;
+    stopTimer();
+    showScreen("welcome");
   });
 
   // Boot

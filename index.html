@@ -4,11 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>VITREE Management Mock Test</title>
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link rel="stylesheet" href="styles.css?v=4" />
 </head>
 <body>
   <div id="app">
-    <!-- WELCOME SCREEN -->
+    <!-- 1. WELCOME -->
     <section id="screen-welcome" class="screen">
       <div class="welcome-card">
         <p class="welcome-emoji" aria-hidden="true">🌻🤍</p>
@@ -17,13 +17,9 @@
         <p class="lede welcome-lede">
           Ready for your VITREE Management practice test? Take a breath — you’ve got this.
         </p>
-        <button type="button" id="btn-welcome" class="btn btn-primary">Continue</button>
       </div>
-    </section>
 
-    <!-- START SCREEN -->
-    <section id="screen-start" class="screen hidden">
-      <header class="hero">
+      <header class="hero compact">
         <p class="eyebrow">Practice · Paper code MGT</p>
         <h1>VITREE Management Mock Test</h1>
         <p class="lede">
@@ -58,10 +54,10 @@
       </ul>
 
       <button type="button" id="btn-start" class="btn btn-primary">Start test</button>
-      <p class="footnote">Questions are original practice items aligned to the official syllabus. A fresh set is drawn every time you start.</p>
+      <p class="footnote">A fresh set of questions is drawn every time you start.</p>
     </section>
 
-    <!-- EXAM SCREEN -->
+    <!-- 2. TEST -->
     <section id="screen-exam" class="screen hidden">
       <header class="exam-bar">
         <div class="exam-meta">
@@ -99,7 +95,7 @@
       </div>
     </section>
 
-    <!-- RESULT SCREEN -->
+    <!-- 3. RESULT -->
     <section id="screen-result" class="screen hidden">
       <header class="hero compact">
         <p class="eyebrow">Attempt complete</p>
@@ -129,7 +125,7 @@
       <div class="result-actions">
         <button type="button" id="btn-mistakes" class="btn btn-secondary">Show mistakes only</button>
         <button type="button" id="btn-all-key" class="btn btn-ghost">Show full answer key</button>
-        <button type="button" id="btn-restart" class="btn btn-primary">Start new paper</button>
+        <button type="button" id="btn-restart" class="btn btn-primary">Back to welcome</button>
       </div>
 
       <div id="answer-key" class="answer-key"></div>
@@ -147,7 +143,7 @@
     </div>
   </div>
 
-  <script src="questions.js?v=3"></script>
-  <script src="app.js?v=3"></script>
+  <script src="questions.js?v=4"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>

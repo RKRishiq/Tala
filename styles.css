@@ -59,13 +59,11 @@ body {
 }
 
 .welcome-card {
-  min-height: min(70vh, 560px);
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: flex-start;
-  max-width: 36rem;
-  padding: 2rem 0 1rem;
+  max-width: 40rem;
+  padding: 0.5rem 0 1.25rem;
   animation: fadeIn 0.35s ease;
 }
 
