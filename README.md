@@ -39,7 +39,7 @@ Syllabus sources:
 
 ## Live site
 
-- App: https://RKRishiq.github.io/Tala/
+- App: https://rkrishiq.github.io/Tala/
 - Repo: https://github.com/RKRishiq/Tala
 
 ## Deploy free on GitHub Pages
