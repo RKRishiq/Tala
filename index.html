@@ -4,57 +4,23 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>VITREE Management Mock Test</title>
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
   <div id="app">
-    <!-- 1. WELCOME -->
-    <section id="screen-welcome" class="screen">
-      <div class="welcome-card">
+    <!-- 1. WELCOME ONLY -->
+    <section id="screen-welcome" class="screen screen-center">
+      <div class="welcome-hero">
         <p class="welcome-emoji" aria-hidden="true">🌻🤍</p>
         <p class="eyebrow">Hello</p>
         <h1 class="welcome-title">Welcome Anon Mutheyy</h1>
         <p class="lede welcome-lede">
-          Ready for your VITREE Management practice test? Take a breath — you’ve got this.
+          Ready for your VITREE Management practice test?<br />
+          Take a breath — you’ve got this.
         </p>
+        <p class="welcome-meta">100 MCQs · 2 hours · No negative marking</p>
+        <button type="button" id="btn-start" class="btn btn-primary btn-lg">Start test</button>
       </div>
-
-      <header class="hero compact">
-        <p class="eyebrow">Practice · Paper code MGT</p>
-        <h1>VITREE Management Mock Test</h1>
-        <p class="lede">
-          Unofficial practice paper for Ph.D. Business Administration in Management.
-          Built to VIT’s published 100-mark blueprint. Not an official VIT question paper.
-        </p>
-      </header>
-
-      <div class="info-grid">
-        <div class="info-item">
-          <span class="info-label">Duration</span>
-          <span class="info-value">2 hours</span>
-        </div>
-        <div class="info-item">
-          <span class="info-label">Questions</span>
-          <span class="info-value">100 MCQs</span>
-        </div>
-        <div class="info-item">
-          <span class="info-label">Marking</span>
-          <span class="info-value">+1 / 0 wrong</span>
-        </div>
-        <div class="info-item">
-          <span class="info-label">Each attempt</span>
-          <span class="info-value">New paper</span>
-        </div>
-      </div>
-
-      <ul class="section-list">
-        <li><strong>70</strong> Management (7 from each of 10 MGT units)</li>
-        <li><strong>15</strong> English Communication</li>
-        <li><strong>15</strong> Statistics &amp; Probability</li>
-      </ul>
-
-      <button type="button" id="btn-start" class="btn btn-primary">Start test</button>
-      <p class="footnote">A fresh set of questions is drawn every time you start.</p>
     </section>
 
     <!-- 2. TEST -->
@@ -143,7 +109,7 @@
     </div>
   </div>
 
-  <script src="questions.js?v=4"></script>
-  <script src="app.js?v=4"></script>
+  <script src="questions.js?v=5"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>
