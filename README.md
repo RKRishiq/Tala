@@ -37,7 +37,14 @@ Syllabus sources:
 - `questions.js` — question bank + numeric templates
 - `build-questions.js` — regenerates `questions.js` (`node build-questions.js`)
 
+## Live site
+
+- App: https://kadhar-claritiq.github.io/vitree-mgt-mock/
+- Repo: https://github.com/kadhar-claritiq/vitree-mgt-mock
+
 ## Deploy free on GitHub Pages
+
+Already enabled for this repo from the `main` branch root. To host a fork:
 
 1. Create a public GitHub repository
 2. Push these files to the `main` branch
